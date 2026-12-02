@@ -158,6 +158,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+workspace.code-workspace
 
 # Spyder project settings
 .spyderproject
